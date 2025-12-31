@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 | Message from Surya to Soumyadip</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    <style>
+        /* Prevent white flash before page loads */
+        body, html {
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a2a;
+            opacity: 0;
+            animation: fadeInBody 1s ease forwards;
+        }
+        
+        @keyframes fadeInBody {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0a0a2a, #1a1a40, #0c0c34);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+            animation: slideIn 1s ease 0.5s both;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        /* Audio Controls */
+        .audio-controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            animation: fadeIn 1s ease 1s both;
+        }
+        
+        .audio-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: none;
+            background: linear-gradient(135deg, #ff3366, #ff9900);
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(255, 51, 102, 0.4);
+        }
+        
+        .audio-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(255, 51, 102, 0.6);
+        }
+        
+        .audio-btn.active {
+            background: linear-gradient(135deg, #00cc88, #00ccff);
+            box-shadow: 0 5px 15px rgba(0, 204, 136, 0.4);
+        }
+        
+        .audio-btn.muted {
+            background: linear-gradient(135deg, #888, #444);
+            box-shadow: 0 5px 15px rgba(136, 136, 136, 0.4);
+        }
+        
+        .audio-btn.pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+            animation: fadeIn 2s ease;
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: #ffd700;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+        }
+        
+        .year-2026 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 6rem;
+            background: linear-gradient(to right, #ff0000, #ff9900, #ffff00, #00ff00, #00ffff, #0000ff, #ff00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            margin: 20px 0;
+            letter-spacing: 8px;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .from-to {
+            font-size: 2rem;
+            color: #00ffcc;
+            margin: 30px 0;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+            animation: glow 2s infinite alternate;
+        }
+        
+        .from-to span {
+            font-weight: 700;
+            color: #ff3366;
+            text-shadow: 0 0 15px rgba(255, 51, 102, 0.7);
+        }
+        
+        .message-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 30px 0;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            animation: slideUp 1.5s ease;
+        }
+        
+        .personal-message {
+            text-align: center;
+            font-size: 1.8rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #ffcc00;
+        }
+        
+        .personal-message span {
+            font-weight: 700;
+            color: #00ffcc;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+        }
+        
+        .exam-motivation {
+            background: rgba(0, 40, 85, 0.8);
+            border-radius: 20px;
+            padding: 35px;
+            margin: 40px 0;
+            border-left: 8px solid #00ffcc;
+            animation: slideInRight 2s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .exam-motivation h2 {
+            color: #00ffcc;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+        }
+        
+        .exam-motivation p {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .advice-box {
+            background: rgba(255, 100, 100, 0.15);
+            border-radius: 20px;
+            padding: 35px;
+            margin: 40px 0;
+            border-right: 8px solid #ff3366;
+            animation: slideInLeft 2s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .advice-box h2 {
+            color: #ff3366;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            text-shadow: 0 0 10px rgba(255, 51, 102, 0.5);
+        }
+        
+        .advice-box ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+        
+        .advice-box li {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            padding-left: 40px;
+            position: relative;
+        }
+        
+        .advice-box li i {
+            position: absolute;
+            left: 0;
+            top: 5px;
+            color: #ff3366;
+            font-size: 1.5rem;
+        }
+        
+        .fireworks-controls {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .fireworks-btn {
+            padding: 20px 40px;
+            background: linear-gradient(to right, #ff0000, #ff9900);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(255, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .fireworks-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 0, 0, 0.7);
+            background: linear-gradient(to right, #ff9900, #ff0000);
+        }
+        
+        .fireworks-btn.active {
+            background: linear-gradient(to right, #00cc00, #00cc88);
+            box-shadow: 0 8px 25px rgba(0, 204, 0, 0.5);
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 50px 0;
+            flex-wrap: wrap;
+        }
+        
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 25px 20px;
+            min-width: 140px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .countdown-item:hover {
+            transform: translateY(-10px);
+            border-color: #ffcc00;
+        }
+        
+        .countdown-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #ffcc00;
+            text-shadow: 0 0 15px rgba(255, 204, 0, 0.7);
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .countdown-label {
+            font-size: 1.3rem;
+            color: #aaa;
+            margin-top: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+            border-top: 2px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 1.2rem;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 20px;
+        }
+        
+        .firework {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 5;
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 5;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes slideInRight {
+            from { transform: translateX(100px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes slideInLeft {
+            from { transform: translateX(-100px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 5px 15px rgba(255, 0, 0, 0.5); }
+            50% { transform: scale(1.05); box-shadow: 0 8px 20px rgba(255, 0, 0, 0.7); }
+            100% { transform: scale(1); box-shadow: 0 5px 15px rgba(255, 0, 0, 0.5); }
+        }
+        
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(0, 255, 204, 0.5); }
+            to { text-shadow: 0 0 20px rgba(0, 255, 204, 0.8), 0 0 30px rgba(0, 255, 204, 0.6); }
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .floating {
+            animation: float 5s ease-in-out infinite;
+        }
+        
+        .spinning {
+            animation: spin 4s linear infinite;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 3.5rem; }
+            .year-2026 { font-size: 4rem; letter-spacing: 5px; }
+            .from-to { font-size: 1.5rem; }
+            .personal-message { font-size: 1.5rem; }
+            .countdown-item { min-width: 110px; padding: 20px 15px; }
+            .countdown-number { font-size: 2.5rem; }
+            .audio-controls { top: 10px; right: 10px; padding: 10px; }
+            .audio-btn { width: 50px; height: 50px; font-size: 1.2rem; }
+            .fireworks-controls { flex-direction: column; align-items: center; }
+            .fireworks-btn { width: 90%; justify-content: center; }
+        }
+        
+        .notification {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            background: rgba(0, 255, 204, 0.9);
+            color: #000;
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-weight: 600;
+            z-index: 1001;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transform: translateX(150%);
+            transition: transform 0.5s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .notification.show {
+            transform: translateX(0);
+        }
+        
+        .notification.warning {
+            background: rgba(255, 204, 0, 0.9);
+        }
+        
+        .music-info {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: #00ffcc;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 255, 204, 0.3);
+            animation: fadeIn 1s ease 1.5s both;
+        }
+        
+        .music-info i {
+            color: #ff3366;
+            font-size: 1.2rem;
+        }
+        
+        /* Loading screen */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0a0a2a, #1a1a40);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .loader {
+            width: 80px;
+            height: 80px;
+            border: 5px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            border-top-color: #ff3366;
+            animation: spin 1s ease-in-out infinite;
+            margin-bottom: 30px;
+        }
+        
+        .loading-text {
+            color: #00ffcc;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+        
+        .loading-dots {
+            display: inline-block;
+            animation: dots 1.5s infinite;
+        }
+        
+        @keyframes dots {
+            0%, 20% { content: '.'; }
+            40% { content: '..'; }
+            60%, 100% { content: '...'; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <div class="loading-text">
+            Loading Celebration<span class="loading-dots"></span>
+        </div>
+    </div>
+    
+    <!-- Audio elements -->
+    <audio id="backgroundMusic" preload="auto">
+        <source src="water.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <audio id="fireworksLoop" preload="auto" loop>
+        <source src="fire.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Notification -->
+    <div class="notification" id="musicNotification">
+        <i class="fas fa-music"></i>
+        <span>Background music started automatically!</span>
+    </div>
+    
+    <!-- Music info -->
+    <div class="music-info" id="musicInfo">
+        <i class="fas fa-play-circle"></i>
+        <span>Both audio tracks playing in background</span>
+    </div>
+    
+    <!-- Audio Controls -->
+    <div class="audio-controls">
+        <button class="audio-btn pulse" id="musicBtn" title="Toggle Background Music">
+            <i class="fas fa-music"></i>
+        </button>
+        <button class="audio-btn pulse" id="soundBtn" title="Toggle Fireworks Sound">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <button class="audio-btn" id="muteAllBtn" title="Mute All Sounds">
+            <i class="fas fa-volume-mute"></i>
+        </button>
+    </div>
+    
+    <!-- Fireworks and confetti will be generated here -->
+    
+    <div class="container">
+        <header>
+            <h1 class="floating">Happy New Year</h1>
+            <div class="year-2026 floating">2026</div>
+            <div class="from-to">
+                <i class="fas fa-heart spinning" style="color:#ff3366; margin-right:15px;"></i>
+                A Special Message From <span>SURYA</span> To <span>SOUMYADIP</span>
+                <i class="fas fa-heart spinning" style="color:#ff3366; margin-left:15px;"></i>
+            </div>
+        </header>
+        
+        <div class="message-box">
+            <p class="personal-message">
+                <i class="fas fa-quote-left" style="color:#ff3366; margin-right:10px;"></i>
+                Dear <span>Soumyadip</span>, as we welcome 2026, I want to wish you the most amazing year ahead! 
+                May all your dreams take flight and may success follow you in every step you take.
+                <i class="fas fa-quote-right" style="color:#ff3366; margin-left:10px;"></i>
+            </p>
+            <p class="personal-message" style="font-size:1.5rem; color:#00ccff; margin-top:20px;">
+                - From your friend, <span style="color:#ff9900;">Surya</span>
+            </p>
+        </div>
+        
+        <div class="exam-motivation">
+            <h2><i class="fas fa-star" style="margin-right:15px;"></i> Best of Luck for Madhyamik 2026!</h2>
+            <p>My dear friend <span>Soumyadip</span>,</p>
+            <p>As we approach our Madhyamik exams, I want to remind you how capable and brilliant you are. All those hours of studying will surely pay off!</p>
+            <p>Remember, this exam is just a stepping stone to the amazing future that awaits you. Stay calm, stay focused, and give it your best shot.</p>
+            <p>I believe in you, and I know you'll achieve outstanding results! Let's conquer this together!</p>
+            <p style="text-align:right; font-style:italic; color:#ffcc00; margin-top:20px;">- Your study buddy, <span style="color:#00ffcc;">Surya</span></p>
+        </div>
+        
+        <div class="advice-box">
+            <h2><i class="fas fa-exclamation-circle" style="margin-right:15px;"></i> Important Study Advice</h2>
+            <ul>
+                <li><i class="fas fa-mobile-alt"></i> Keep mobile phones and social media away during study hours</li>
+                <li><i class="fas fa-clock"></i> Follow a strict study timetable with regular breaks</li>
+                <li><i class="fas fa-book-open"></i> Focus on understanding concepts rather than rote learning</li>
+                <li><i class="fas fa-apple-alt"></i> Maintain good health with proper sleep and nutrition</li>
+                <li><i class="fas fa-file-alt"></i> Practice with previous years' question papers</li>
+                <li><i class="fas fa-brain"></i> Revise regularly to strengthen your memory</li>
+                <li><i class="fas fa-handshake"></i> Help each other - we can study together sometimes!</li>
+            </ul>
+        </div>
+        
+        <div class="countdown">
+            <div class="countdown-item">
+                <div class="countdown-number" id="days">365</div>
+                <div class="countdown-label">Days to 2026</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="hours">24</div>
+                <div class="countdown-label">Hours</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="minutes">60</div>
+                <div class="countdown-label">Minutes</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="seconds">60</div>
+                <div class="countdown-label">Seconds</div>
+            </div>
+        </div>
+        
+        <div class="fireworks-controls">
+            <button class="fireworks-btn" id="fireworksBtn">
+                <i class="fas fa-fire"></i> Launch Fireworks <i class="fas fa-fire"></i>
+            </button>
+            <button class="fireworks-btn" id="autoFireworksBtn">
+                <i class="fas fa-bolt"></i> Auto Fireworks: ON <i class="fas fa-bolt"></i>
+            </button>
+        </div>
+        
+        <footer>
+            <p><i class="fas fa-graduation-cap" style="color:#00ffcc; margin-right:10px;"></i> Wishing Soumyadip outstanding success in Madhyamik Exams 2026!</p>
+            <p style="margin-top:15px;">Remember: Your hard work today will shape your tomorrow. Stay focused, stay determined!</p>
+            <p style="margin-top:15px; color:#ffcc00; font-size:1.3rem;"><i class="fas fa-handshake" style="margin-right:10px;"></i> Let's make 2026 our year of success!</p>
+            <p style="margin-top:20px; font-size:1rem; color:#aaa;">
+                <i class="fas fa-volume-up" style="margin-right:5px;"></i> 
+                Both audio tracks play automatically in background
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Audio elements
+        const backgroundMusic = document.getElementById('backgroundMusic');
+        const fireworksLoop = document.getElementById('fireworksLoop');
+        
+        // State variables
+        let musicEnabled = true;
+        let soundEnabled = true;
+        let autoFireworksEnabled = true;
+        let fireworksInterval;
+        let userInteracted = false;
+        
+        // Show notification
+        function showNotification(message, type = 'info') {
+            const notification = document.getElementById('musicNotification');
+            const notificationText = notification.querySelector('span');
+            
+            notificationText.textContent = message;
+            notification.className = 'notification ' + type;
+            notification.classList.add('show');
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Update music info
+        function updateMusicInfo() {
+            const musicInfo = document.getElementById('musicInfo');
+            if (musicEnabled && soundEnabled) {
+                musicInfo.innerHTML = '<i class="fas fa-play-circle"></i> <span>Both audio tracks playing</span>';
+                musicInfo.style.color = '#00ffcc';
+            } else if (musicEnabled && !soundEnabled) {
+                musicInfo.innerHTML = '<i class="fas fa-music"></i> <span>Only background music playing</span>';
+                musicInfo.style.color = '#00ffcc';
+            } else if (!musicEnabled && soundEnabled) {
+                musicInfo.innerHTML = '<i class="fas fa-fire"></i> <span>Only fireworks sounds playing</span>';
+                musicInfo.style.color = '#ff9900';
+            } else {
+                musicInfo.innerHTML = '<i class="fas fa-volume-mute"></i> <span>All audio muted</span>';
+                musicInfo.style.color = '#ff6666';
+            }
+        }
+        
+        // Initialize audio with both tracks playing in background
+        function initializeAudio() {
+            // Set volume levels
+            backgroundMusic.volume = 0.4; // Lower volume for background music
+            fireworksLoop.volume = 0.3; // Even lower for continuous fireworks loop
+            
+            // Hide loading screen after a short delay
+            setTimeout(() => {
+                document.getElementById('loadingScreen').classList.add('hidden');
+                document.body.style.opacity = '1';
+                
+                // Auto-start both audio tracks
+                if (musicEnabled) {
+                    backgroundMusic.play().then(() => {
+                        console.log("Background music started automatically");
+                        showNotification("Background music (water.mp3) started!");
+                        updateMusicInfo();
+                        
+                        // Start fireworks loop
+                        if (soundEnabled) {
+                            setTimeout(() => {
+                                fireworksLoop.play().then(() => {
+                                    console.log("Fireworks loop started automatically");
+                                    showNotification("Fireworks sounds (fire.mp3) started!");
+                                    updateMusicInfo();
+                                }).catch(e => {
+                                    console.log("Fireworks loop autoplay prevented:", e);
+                                });
+                            }, 500);
+                        }
+                        
+                        // Start auto fireworks visual
+                        startAutoFireworks();
+                        
+                        // Make buttons pulse
+                        document.getElementById('musicBtn').classList.add('pulse');
+                        document.getElementById('soundBtn').classList.add('pulse');
+                        
+                    }).catch(e => {
+                        console.log("Background music autoplay prevented:", e);
+                        showNotification("Click anywhere to enable audio playback", "warning");
+                        
+                        // Enable audio after first user interaction
+                        document.body.addEventListener('click', enableAudioAfterInteraction, { once: true });
+                    });
+                }
+            }, 1500); // Show loading screen for 1.5 seconds
+            
+            // Setup music ended event to restart automatically
+            backgroundMusic.addEventListener('ended', function() {
+                if (musicEnabled) {
+                    console.log("Background music ended, restarting...");
+                    this.currentTime = 0;
+                    this.play().catch(e => console.log("Could not restart music:", e));
+                }
+            });
+            
+            // Fireworks loop is already set to loop, but handle errors
+            fireworksLoop.addEventListener('error', function() {
+                console.log("Fireworks loop error, trying to restart...");
+                if (soundEnabled && this.error) {
+                    setTimeout(() => {
+                        this.load();
+                        this.play().catch(e => console.log("Still could not play fireworks loop"));
+                    }, 1000);
+                }
+            });
+        }
+        
+        // Enable audio after user interaction
+        function enableAudioAfterInteraction() {
+            userInteracted = true;
+            
+            if (musicEnabled) {
+                backgroundMusic.play().then(() => {
+                    showNotification("Audio enabled! Both tracks now playing.");
+                    updateMusicInfo();
+                    
+                    if (soundEnabled) {
+                        fireworksLoop.play().catch(e => console.log("Could not start fireworks loop:", e));
+                    }
+                    
+                    // Start auto fireworks visual
+                    startAutoFireworks();
+                    
+                }).catch(e => {
+                    console.log("Still couldn't play audio:", e);
+                });
+            }
+        }
+        
+        // Audio control buttons
+        document.getElementById('musicBtn').addEventListener('click', function() {
+            musicEnabled = !musicEnabled;
+            if (musicEnabled) {
+                backgroundMusic.play().then(() => {
+                    this.classList.add('active');
+                    this.classList.remove('muted');
+                    this.innerHTML = '<i class="fas fa-music"></i>';
+                    this.classList.add('pulse');
+                    showNotification("Background music resumed");
+                    updateMusicInfo();
+                }).catch(e => {
+                    console.log("Could not resume music:", e);
+                    musicEnabled = false;
+                });
+            } else {
+                backgroundMusic.pause();
+                this.classList.remove('active');
+                this.classList.add('muted');
+                this.innerHTML = '<i class="fas fa-music-slash"></i>';
+                this.classList.remove('pulse');
+                showNotification("Background music paused", "warning");
+                updateMusicInfo();
+            }
+        });
+        
+        document.getElementById('soundBtn').addEventListener('click', function() {
+            soundEnabled = !soundEnabled;
+            if (soundEnabled) {
+                fireworksLoop.play().then(() => {
+                    this.classList.add('active');
+                    this.classList.remove('muted');
+                    this.innerHTML = '<i class="fas fa-volume-up"></i>';
+                    this.classList.add('pulse');
+                    showNotification("Fireworks sounds enabled");
+                    updateMusicInfo();
+                }).catch(e => {
+                    console.log("Could not start fireworks loop:", e);
+                    soundEnabled = false;
+                });
+            } else {
+                fireworksLoop.pause();
+                this.classList.remove('active');
+                this.classList.add('muted');
+                this.innerHTML = '<i class="fas fa-volume-off"></i>';
+                this.classList.remove('pulse');
+                showNotification("Fireworks sounds disabled", "warning");
+                updateMusicInfo();
+            }
+        });
+        
+        document.getElementById('muteAllBtn').addEventListener('click', function() {
+            if (musicEnabled || soundEnabled) {
+                // Mute all
+                backgroundMusic.pause();
+                fireworksLoop.pause();
+                musicEnabled = false;
+                soundEnabled = false;
+                
+                document.getElementById('musicBtn').classList.remove('active');
+                document.getElementById('musicBtn').classList.add('muted');
+                document.getElementById('musicBtn').innerHTML = '<i class="fas fa-music-slash"></i>';
+                document.getElementById('musicBtn').classList.remove('pulse');
+                
+                document.getElementById('soundBtn').classList.remove('active');
+                document.getElementById('soundBtn').classList.add('muted');
+                document.getElementById('soundBtn').innerHTML = '<i class="fas fa-volume-off"></i>';
+                document.getElementById('soundBtn').classList.remove('pulse');
+                
+                this.classList.add('active');
+                this.innerHTML = '<i class="fas fa-volume-mute"></i>';
+                
+                showNotification("All sounds muted", "warning");
+                updateMusicInfo();
+            } else {
+                // Unmute all
+                Promise.all([
+                    backgroundMusic.play(),
+                    fireworksLoop.play()
+                ]).then(() => {
+                    musicEnabled = true;
+                    soundEnabled = true;
+                    
+                    document.getElementById('musicBtn').classList.add('active');
+                    document.getElementById('musicBtn').classList.remove('muted');
+                    document.getElementById('musicBtn').innerHTML = '<i class="fas fa-music"></i>';
+                    document.getElementById('musicBtn').classList.add('pulse');
+                    
+                    document.getElementById('soundBtn').classList.add('active');
+                    document.getElementById('soundBtn').classList.remove('muted');
+                    document.getElementById('soundBtn').innerHTML = '<i class="fas fa-volume-up"></i>';
+                    document.getElementById('soundBtn').classList.add('pulse');
+                    
+                    this.classList.remove('active');
+                    this.innerHTML = '<i class="fas fa-volume-up"></i>';
+                    
+                    showNotification("All sounds enabled");
+                    updateMusicInfo();
+                }).catch(e => {
+                    console.log("Could not unmute all:", e);
+                });
+            }
+        });
+        
+        // Create fireworks and confetti elements
+        function createFireworks() {
+            const colors = ['#ff0000', '#ff9900', '#ffff00', '#00ff00', '#00ffff', '#0000ff', '#ff00ff'];
+            
+            // Create multiple fireworks
+            for (let i = 0; i < 60; i++) {
+                setTimeout(() => {
+                    createFirework();
+                }, i * 80);
+            }
+            
+            // Create confetti
+            for (let i = 0; i < 250; i++) {
+                setTimeout(() => {
+                    createConfetti();
+                }, i * 40);
+            }
+        }
+        
+        function createFirework() {
+            const firework = document.createElement('div');
+            firework.className = 'firework';
+            
+            // Random position
+            const x = Math.random() * window.innerWidth;
+            const y = Math.random() * window.innerHeight;
+            
+            // Random color
+            const colors = ['#ff0000', '#ff9900', '#ffff00', '#00ff00', '#00ffff', '#0000ff', '#ff00ff'];
+            const color = colors[Math.floor(Math.random() * colors.length)];
+            
+            firework.style.left = `${x}px`;
+            firework.style.top = `${y}px`;
+            firework.style.backgroundColor = color;
+            firework.style.boxShadow = `0 0 15px ${color}, 0 0 30px ${color}`;
+            
+            document.body.appendChild(firework);
+            
+            // Animate firework
+            const size = 5 + Math.random() * 20;
+            const duration = 0.5 + Math.random() * 1.5;
+            
+            firework.animate([
+                { transform: 'scale(0)', opacity: 1 },
+                { transform: `scale(${size})`, opacity: 0 }
+            ], {
+                duration: duration * 1000,
+                easing: 'ease-out'
+            });
+            
+            // Remove after animation
+            setTimeout(() => {
+                if (firework.parentNode) {
+                    firework.remove();
+                }
+            }, duration * 1000);
+        }
+        
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            
+            // Random position
+            const x = Math.random() * window.innerWidth;
+            
+            // Random color
+            const colors = ['#ff0000', '#ff9900', '#ffff00', '#00ff00', '#00ffff', '#0000ff', '#ff00ff'];
+            const color = colors[Math.floor(Math.random() * colors.length)];
+            
+            confetti.style.left = `${x}px`;
+            confetti.style.top = `-10px`;
+            confetti.style.backgroundColor = color;
+            
+            // Random shape
+            if (Math.random() > 0.5) {
+                confetti.style.borderRadius = '50%';
+            } else {
+                confetti.style.width = '10px';
+                confetti.style.height = '18px';
+            }
+            
+            document.body.appendChild(confetti);
+            
+            // Random animation
+            const duration = 2 + Math.random() * 4;
+            const horizontalMovement = (Math.random() - 0.5) * 300;
+            
+            confetti.animate([
+                { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+                { transform: `translateY(${window.innerHeight}px) translateX(${horizontalMovement}px) rotate(${360 * 3}deg)`, opacity: 0 }
+            ], {
+                duration: duration * 1000,
+                easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)'
+            });
+            
+            // Remove after animation
+            setTimeout(() => {
+                if (confetti.parentNode) {
+                    confetti.remove();
+                }
+            }, duration * 1000);
+        }
+        
+        // Auto fireworks function
+        function startAutoFireworks() {
+            if (fireworksInterval) clearInterval(fireworksInterval);
+            
+            fireworksInterval = setInterval(() => {
+                if (autoFireworksEnabled && Math.random() > 0.5) {
+                    createFirework();
+                }
+                if (autoFireworksEnabled && Math.random() > 0.7) {
+                    createConfetti();
+                }
+            }, 800);
+        }
+        
+        function stopAutoFireworks() {
+            if (fireworksInterval) {
+                clearInterval(fireworksInterval);
+                fireworksInterval = null;
+            }
+        }
+        
+        // Countdown to New Year 2026
+        function updateCountdown() {
+            const now = new Date();
+            const newYear = new Date('January 1, 2026 00:00:00');
+            const diff = newYear - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(3, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Initialize everything
+        document.addEventListener('DOMContentLoaded', function() {
+            // Update countdown every second
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            
+            // Initialize audio system
+            initializeAudio();
+            
+            // Add fireworks button functionality
+            document.getElementById('fireworksBtn').addEventListener('click', function() {
+                createFireworks();
+                
+                // Button feedback
+                this.innerHTML = '<i class="fas fa-fire"></i> FIREWORKS ACTIVE! <i class="fas fa-fire"></i>';
+                this.classList.add('active');
+                
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-fire"></i> Launch Fireworks <i class="fas fa-fire"></i>';
+                    this.classList.remove('active');
+                }, 3000);
+            });
+            
+            // Auto fireworks toggle button
+            document.getElementById('autoFireworksBtn').addEventListener('click', function() {
+                autoFireworksEnabled = !autoFireworksEnabled;
+                
+                if (autoFireworksEnabled) {
+                    this.innerHTML = '<i class="fas fa-bolt"></i> Auto Fireworks: ON <i class="fas fa-bolt"></i>';
+                    this.classList.add('active');
+                    startAutoFireworks();
+                    showNotification("Auto fireworks enabled");
+                } else {
+                    this.innerHTML = '<i class="fas fa-bolt"></i> Auto Fireworks: OFF <i class="fas fa-bolt"></i>';
+                    this.classList.remove('active');
+                    stopAutoFireworks();
+                    showNotification("Auto fireworks disabled", "warning");
+                }
+            });
+            
+            // Create some initial fireworks after delay
+            setTimeout(() => {
+                createFireworks();
+            }, 2500);
+            
+            // Make the audio buttons active initially
+            document.getElementById('musicBtn').classList.add('active');
+            document.getElementById('soundBtn').classList.add('active');
+            
+            // Add interaction sound for buttons
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Small visual feedback
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                    
+                    // Mark user interaction for audio
+                    if (!userInteracted) {
+                        enableAudioAfterInteraction();
+                    }
+                });
+            });
+            
+            // Also trigger audio on any key press
+            document.addEventListener('keydown', function() {
+                if (!userInteracted) {
+                    enableAudioAfterInteraction();
+                }
+            });
+        });
+        
+        // Handle visibility change
+        document.addEventListener('visibilitychange', function() {
+            if (document.hidden) {
+                // Tab is not active, lower volume
+                backgroundMusic.volume = 0.1;
+                fireworksLoop.volume = 0.1;
+            } else {
+                // Tab is active again, restore volume
+                backgroundMusic.volume = 0.4;
+                fireworksLoop.volume = 0.3;
+                
+                // Ensure both are playing if enabled
+                if (musicEnabled && backgroundMusic.paused) {
+                    backgroundMusic.play().catch(e => console.log("Could not resume music"));
+                }
+                if (soundEnabled && fireworksLoop.paused) {
+                    fireworksLoop.play().catch(e => console.log("Could not resume fireworks loop"));
+                }
+            }
+        });
+        
+        // Periodically check if audio is still playing
+        setInterval(() => {
+            if (musicEnabled && backgroundMusic.paused && backgroundMusic.currentTime >= backgroundMusic.duration - 1) {
+                // Background music has ended, restart it
+                backgroundMusic.currentTime = 0;
+                backgroundMusic.play().catch(e => console.log("Could not restart background music"));
+            }
+            
+            if (soundEnabled && fireworksLoop.paused) {
+                // Fireworks loop stopped, restart it
+                fireworksLoop.play().catch(e => console.log("Could not restart fireworks loop"));
+            }
+        }, 5000);
+    </script>
+</body>
+</html>
